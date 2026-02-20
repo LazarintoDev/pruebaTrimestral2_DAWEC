@@ -1,0 +1,22 @@
+<main>
+  <h2 class="d-flex justify-content-center mt-5">Listado de Series</h2>
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Título</th>
+        <th>Canal</th>
+        <th>Rating</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (serie of series; track serie._id) {
+        <tr>
+          <td>{{ serie.title }}</td>
+          <td>{{ serie.channel }}</td>
+          <td>{{ serie.rating }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</main>
